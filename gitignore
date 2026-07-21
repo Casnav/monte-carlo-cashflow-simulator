@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Generated outputs (keep one sample committed manually if you want to show it,
+# but avoid committing every timestamped chart run)
+monte_carlo_results_*.png
